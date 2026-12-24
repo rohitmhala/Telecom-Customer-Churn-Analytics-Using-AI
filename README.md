@@ -25,8 +25,10 @@ Live sections (all functional):
 ## Quick Start (local)
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/<rohitmhala>/<Telecom-Customer-Churn-Analytics-Using-AI
+>.git
+cd <Telecom-Customer-Churn-Analytics-Using-AI
+>
 
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
